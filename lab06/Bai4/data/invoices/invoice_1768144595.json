@@ -1,0 +1,22 @@
+{
+    "customer": {
+        "name": "Nguy\u1ec5n V\u0103n A",
+        "email": "abcd@gmail.com",
+        "phone": "0123456789"
+    },
+    "items": [
+        {
+            "name": "B\u00e1nh",
+            "qty": 2,
+            "price": 3,
+            "total": 6
+        }
+    ],
+    "discount": 0,
+    "vat": 0,
+    "payment": "Tien mat",
+    "subtotal": 6,
+    "discount_amount": 0,
+    "vat_amount": 0,
+    "grand_total": 6
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "id": "123",
+        "title": "jhj",
+        "author": "nbv",
+        "year": 1900,
+        "category": "Giáo trình",
+        "quantity": 1
+    },
+    {
+        "id": "12345",
+        "title": "Hồng Lâu Mộng",
+        "author": "Tào Tuyết Cần",
+        "year": 1900,
+        "category": "Văn học",
+        "quantity": 1
+    },
+    {
+        "id": "1234",
+        "title": "Thủy Hử",
+        "author": "Thi Nại Am",
+        "year": 1901,
+        "category": "Văn học",
+        "quantity": 2
+    }
+]
